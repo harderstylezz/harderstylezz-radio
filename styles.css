@@ -246,3 +246,29 @@ footer{background:#030306;border-top-color:rgba(237,40,181,.48)}
   .hero-tagline{font-size:15px;letter-spacing:.18em;margin-bottom:8px}
   .hero-meta{font-size:8px;letter-spacing:.08em}
 }
+
+
+/* Final Spectrum header: use the supplied finished artwork, including its exact typography.
+   All HTML headline overlays are removed so no text can cover the portrait. */
+.hero{
+  display:block;
+  width:100%;
+  height:auto;
+  min-height:0;
+  aspect-ratio:16 / 9;
+  padding:0;
+  overflow:hidden;
+  background:#000 url("hero-spectrum-header.webp") center center / 100% 100% no-repeat;
+  border-bottom:1px solid rgba(8,169,255,.55);
+}
+.hero-content{display:none !important;}
+@media(max-width:650px){
+  .hero{
+    display:block;
+    height:auto;
+    min-height:0;
+    aspect-ratio:16 / 9;
+    padding:0;
+    background:#000 url("hero-spectrum-header.webp") center center / 100% 100% no-repeat;
+  }
+}
