@@ -2,7 +2,7 @@
 window.HARDERSTYLEZZ_DATA = {
   brand: 'HarderstyleZZ',
   tagline: 'Music Connects Us',
-  release: {title:'COLORS OF EUPHORIA', date:'2027-01-29T18:00:00+01:00', artwork:'colors-of-euphoria-cover.webp', link:'', description:'A new euphoric hardstyle album by HarderstyleZZ. The journey begins 29 January 2027.'},
+  release: {title:'COLORS OF EUPHORIA', date:'2027-01-29T18:00:00+01:00', artwork:'colors-of-euphoria-album-mockup.jpg', link:'', description:'A new euphoric hardstyle album by HarderstyleZZ. The journey begins 29 January 2027.'},
   links: {
     spotifyPlaylist:'https://open.spotify.com/playlist/3tQu5lZA2vadyCyvQaaVO2',
     youtubeOfficialReleases:'https://www.youtube.com/channel/UCy9JzLbA_5kqcZcvr2yZz0A',

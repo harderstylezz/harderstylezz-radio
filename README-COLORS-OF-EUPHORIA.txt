@@ -7,3 +7,9 @@ HARDERSTYLEZZ WEBSITE UPDATE — COLORS OF EUPHORIA
 - Preserved the existing album release panel, release artwork, countdown, release data, catalog, links, navigation, scripts and other website functionality.
 
 Upload the contents of this ZIP to the existing hosting/repository, keeping CNAME.
+
+
+UPDATE 2 JANUARY 2027
+- Replaced the Upcoming Album Release artwork with the supplied COLORS OF EUPHORIA CD mockup image.
+- Kept the existing release date and live countdown unchanged.
+- The complete mockup is displayed without cropping alongside the countdown.
