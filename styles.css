@@ -272,3 +272,13 @@ footer{background:#030306;border-top-color:rgba(237,40,181,.48)}
     background:#000 url("hero-spectrum-header.webp") center center / 100% 100% no-repeat;
   }
 }
+
+/* COLORS OF EUPHORIA upcoming album artwork placeholder */
+.release-art-placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:16px;padding:24px;background:radial-gradient(ellipse at 50% 42%,rgba(113,86,153,.48),transparent 48%),radial-gradient(ellipse at 18% 18%,rgba(32,132,167,.34),transparent 40%),radial-gradient(ellipse at 85% 78%,rgba(191,139,73,.28),transparent 42%),linear-gradient(145deg,#101b36,#090d1c 58%,#17132b);color:#f5e8ce;overflow:hidden}
+.release-art-placeholder:before,.release-art-placeholder:after{content:"";position:absolute;inset:12%;border:1px solid rgba(226,192,132,.22);transform:rotate(22deg);pointer-events:none}
+.release-art-placeholder:after{inset:19%;transform:rotate(-18deg);border-color:rgba(132,177,214,.2)}
+.release-art-placeholder span,.release-art-placeholder strong,.release-art-placeholder small{position:relative;z-index:1}
+.release-art-placeholder span{font-size:10px;letter-spacing:.42em;color:#d9bd8c}
+.release-art-placeholder strong{font:normal clamp(25px,3vw,42px)/1.15 Georgia,serif;letter-spacing:.12em;text-shadow:0 3px 22px #000}
+.release-art-placeholder small{font-size:9px;letter-spacing:.18em;color:#b8c5d5}
+@media(max-width:650px){.release-art-placeholder{min-height:260px}.release-art-placeholder strong{font-size:31px}}

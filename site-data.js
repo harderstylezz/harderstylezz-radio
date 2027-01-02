@@ -2,7 +2,7 @@
 window.HARDERSTYLEZZ_DATA = {
   brand: 'HarderstyleZZ',
   tagline: 'Music Connects Us',
-  release: {title:'Christmas Nights & New Year Lights', date:'2026-12-14T00:00:00+01:00', artwork:'christmas.jpg', link:'', description:'Celebrate the festive season with euphoric hardstyle.'},
+  release: {title:'COLORS OF EUPHORIA', date:'2027-01-29T18:00:00+01:00', artwork:'colors-of-euphoria-cover.webp', link:'', description:'A new euphoric hardstyle album by HarderstyleZZ. The journey begins 29 January 2027.'},
   links: {
     spotifyPlaylist:'https://open.spotify.com/playlist/3tQu5lZA2vadyCyvQaaVO2',
     youtubeOfficialReleases:'https://www.youtube.com/channel/UCy9JzLbA_5kqcZcvr2yZz0A',
@@ -14,11 +14,12 @@ window.HARDERSTYLEZZ_DATA = {
     tiktok:'https://www.tiktok.com/@harderstylezz_official',
     email:'mailto:harderstylezz3@gmail.com'
   },
-  spotlight: {month:'DECEMBER 2026',title:'Chasing Forever',artist:'HarderstyleZZ',art:'chasing-forever.jpg',url:'https://www.youtube.com/watch?v=cWvNe910_Iw'},
+  spotlight: {month:'JANUARY 2027',title:'The Spectrum',artist:'HarderstyleZZ',art:'the-spectrum-cover.webp',url:'https://www.youtube.com/watch?v=DH4Sgmt69bw'},
   shows: [
+    {category:'MONTHLY MIX SERIES',title:'Euphoric Motion',subtitle:'January 2027 · Episode 01',description:'COMING SOON',art:'euphoric-motion-january-2027.webp',comingSoon:true},
+    {category:'MONTHLY MIX SERIES',title:'Rawstyle Madness',subtitle:'January 2027 · Episode 01',description:'COMING SOON',art:'rawstyle-madness-january-2027.webp',comingSoon:true},
     {category:'SPECIAL EDITION',title:'Yearmix 2026',subtitle:'Best of HarderstyleZZ 2026',description:'Year-end mix',art:'yearmix.jpg',unlockAt:'2026-11-28T00:00:00+01:00'},
     {category:'MONTHLY MIX SERIES',title:'Euphoric Motion',subtitle:'December 2026 · Episode 12',description:'Euphoric Hardstyle Mix',art:'euphoric-motion-12.jpg',unlockAt:'2026-12-01T00:00:00+01:00'},
-    {category:'MONTHLY MIX SERIES',title:'Rawstyle Madness',subtitle:'December 2026 · Episode 12',description:'Rawstyle Mix',art:'rawstyle-madness-12.jpg',unlockAt:'2026-12-30T00:00:00+01:00'},
     {category:'MONTHLY MIX SERIES',title:'Rawstyle Madness',subtitle:'November 2026 · Episode 11',description:'Rawstyle Mix',art:'rawstyle-madness-11.jpg',url:'https://www.youtube.com/watch?v=LHWqFFm8Nf8'},
     {category:'ARTIST SPOTLIGHT · NEW EPISODE',title:'Spotlight Sessions',subtitle:'Headhunterz · December 2026 · Episode 03',description:'Featured Artist Session',art:'show-spotlight-headhunterz-episode-03.jpg',url:'https://youtu.be/ivuNtw1mxzw',unlockAt:'2026-12-09T00:00:00+01:00'},
     {category:'NEW EPISODE · MONTHLY MIX SERIES',title:'Euphoric Motion',subtitle:'November 2026 · Episode 11',description:'Euphoric Hardstyle Mix 2026',art:'show-euphoric-motion-episode-11.jpg',url:'https://www.youtube.com/watch?v=a9w-b2d1Odk',unlockAt:'2026-10-31T18:00:00+01:00'},
@@ -38,7 +39,6 @@ window.HARDERSTYLEZZ_DATA = {
   singles: [
     {title:'Clouds of Venus 2.0',art:'clouds-of-venus.jpg',url:'https://www.youtube.com/watch?v=yVRDr5uvLMs'},
     {title:'Chasing Forever',art:'chasing-forever.jpg',url:'https://www.youtube.com/watch?v=cWvNe910_Iw'},
-    {title:'Kicky Kicky!',art:'kicky-kicky.jpg',comingSoon:true},
     {title:'Christmas Nights & New Year Lights',art:'christmas.jpg',unlockAt:'2026-12-14T00:00:00+01:00'},
     {title:'The Silent Realm (The Awakening)',art:'single-the-silent-realm-the-awakening.jpg',subtitle:'HARDERSTYLEZZ · HYPNOTIC HARDSTYLE',description:'First single from the forthcoming album The Silent Realm · Out now',url:'https://open.spotify.com/track/22XBBaMzPa9wREN19opUy6'},
     {title:'Under The Surface',art:'single-under-the-surface.jpg',subtitle:'HARDERSTYLEZZ · HYPNOTIC HARDSTYLE',description:'New single · Available 20 November 2026 at 00:00 CET',url:'https://youtu.be/5Ed-1IRRZV0',unlockAt:'2026-11-20T00:00:00+01:00'},
