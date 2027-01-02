@@ -1,12 +1,10 @@
 HARDERSTYLEZZ WEBSITE UPDATE
 
-Included in this update:
-- Header artwork text changed to MUSIC connects us while retaining the existing visual style.
-- COLORS OF EUPHORIA album cover added to the upcoming release section.
-- The Spectrum set as January 2027 Track of the Month with the supplied YouTube link.
-- Euphoric Motion January 2027 and Rawstyle Madness January 2027 added to Shows & Special Editions as Coming Soon.
-- December 2026 Rawstyle Madness show and Kicky Kicky single removed.
-- HarderstyleZZ Records YouTube channel added below Official Releases.
-- Existing release countdown and site content retained.
+- Upcoming album cover is displayed in the COLORS OF EUPHORIA release panel.
+- Header uses the clean original portrait artwork with the words MUSIC / connects us placed in the left-side negative space; no overlay crosses the face.
+- The Spectrum remains Track of the Month with its YouTube link.
+- Euphoric Motion January and Rawstyle Madness January remain marked Coming Soon.
+- Yearmix 2026 and Euphoric Motion December now have playable YouTube buttons opening at the supplied timestamps.
+- HarderstyleZZ Records channel link and earlier catalog changes are retained.
 
-Upload the contents of this ZIP to the website's existing hosting/repository, keeping the CNAME file.
+Upload the contents of this ZIP to the existing hosting/repository, keeping CNAME.

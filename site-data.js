@@ -18,8 +18,8 @@ window.HARDERSTYLEZZ_DATA = {
   shows: [
     {category:'MONTHLY MIX SERIES',title:'Euphoric Motion',subtitle:'January 2027 · Episode 01',description:'COMING SOON',art:'euphoric-motion-january-2027.webp',comingSoon:true},
     {category:'MONTHLY MIX SERIES',title:'Rawstyle Madness',subtitle:'January 2027 · Episode 01',description:'COMING SOON',art:'rawstyle-madness-january-2027.webp',comingSoon:true},
-    {category:'SPECIAL EDITION',title:'Yearmix 2026',subtitle:'Best of HarderstyleZZ 2026',description:'Year-end mix',art:'yearmix.jpg',unlockAt:'2026-11-28T00:00:00+01:00'},
-    {category:'MONTHLY MIX SERIES',title:'Euphoric Motion',subtitle:'December 2026 · Episode 12',description:'Euphoric Hardstyle Mix',art:'euphoric-motion-12.jpg',unlockAt:'2026-12-01T00:00:00+01:00'},
+    {category:'SPECIAL EDITION',title:'Yearmix 2026',subtitle:'Best of HarderstyleZZ 2026',description:'Year-end mix',art:'yearmix.jpg',url:'https://www.youtube.com/watch?v=3oxSAIMaeso&t=424s'},
+    {category:'MONTHLY MIX SERIES',title:'Euphoric Motion',subtitle:'December 2026 · Episode 12',description:'Euphoric Hardstyle Mix',art:'euphoric-motion-12.jpg',url:'https://www.youtube.com/watch?v=B8OWSpYfZYQ&t=3204s'},
     {category:'MONTHLY MIX SERIES',title:'Rawstyle Madness',subtitle:'November 2026 · Episode 11',description:'Rawstyle Mix',art:'rawstyle-madness-11.jpg',url:'https://www.youtube.com/watch?v=LHWqFFm8Nf8'},
     {category:'ARTIST SPOTLIGHT · NEW EPISODE',title:'Spotlight Sessions',subtitle:'Headhunterz · December 2026 · Episode 03',description:'Featured Artist Session',art:'show-spotlight-headhunterz-episode-03.jpg',url:'https://youtu.be/ivuNtw1mxzw',unlockAt:'2026-12-09T00:00:00+01:00'},
     {category:'NEW EPISODE · MONTHLY MIX SERIES',title:'Euphoric Motion',subtitle:'November 2026 · Episode 11',description:'Euphoric Hardstyle Mix 2026',art:'show-euphoric-motion-episode-11.jpg',url:'https://www.youtube.com/watch?v=a9w-b2d1Odk',unlockAt:'2026-10-31T18:00:00+01:00'},
