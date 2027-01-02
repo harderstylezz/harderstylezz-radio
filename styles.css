@@ -249,51 +249,22 @@ footer{background:#030306;border-top-color:rgba(237,40,181,.48)}
 
 
 
-/* Clean MUSIC connects us header: keep the portrait unobstructed on the right. */
+/* COLORS OF EUPHORIA full-width header artwork — show the complete image without cropping. */
 .hero{
-  display:flex;
+  display:block;
   width:100%;
-  height:clamp(420px,40vw,640px);
-  min-height:420px;
-  aspect-ratio:auto;
+  height:auto;
+  min-height:0;
   padding:0;
   overflow:hidden;
-  align-items:center;
-  background:#030306 url("hero-harderstylezz.webp") center right / auto 100% no-repeat;
+  background:#030306;
   border-bottom:1px solid rgba(8,169,255,.55);
 }
-.hero-content{
-  display:block !important;
-  width:min(42%,560px);
-  max-width:42%;
-  margin-left:max(4%,calc((100vw - 1250px)/2));
-  margin-right:auto;
-  padding:35px 0;
-  position:relative;
-  z-index:1;
-  text-align:left;
+.hero-image{
+  display:block;
+  width:100%;
+  height:auto;
+  max-width:none;
+  object-fit:contain;
 }
-.hero h1{
-  margin:16px 0 8px;
-  color:#fff;
-  font:500 clamp(54px,7vw,104px)/.98 Arial,Helvetica,sans-serif;
-  letter-spacing:.12em;
-  text-shadow:0 3px 25px rgba(0,0,0,.4);
-}
-.hero .eyebrow{color:#19e5d1;letter-spacing:.28em}
-.hero .soundline{width:min(390px,90%);margin:18px 0;background:linear-gradient(90deg,#08a9ff,#19e5d1,#8fe52d,#ff7a18,#ed28b5)}
-.hero-tagline{margin:0;color:#fff;font-size:clamp(19px,2.4vw,31px);letter-spacing:.24em;text-shadow:0 2px 16px rgba(0,0,0,.5)}
 .release-art img{display:block;object-fit:cover;object-position:center 32%;}
-@media(max-width:900px){
- .hero{background-position:center right;background-size:auto 100%;}
- .hero-content{width:45%;max-width:45%;margin-left:3%;}
- .hero h1{font-size:clamp(48px,7vw,72px)}
- .hero-tagline{font-size:clamp(16px,2.2vw,22px)}
-}
-@media(max-width:650px){
- .hero{height:auto;min-height:0;display:block;padding-top:clamp(220px,70vw,330px);background-position:center top;background-size:auto clamp(220px,70vw,330px);}
- .hero-content{width:100%;max-width:none;margin:0;padding:20px 14px 26px;text-align:center;background:linear-gradient(180deg,rgba(3,3,6,.94),#030306);}
- .hero h1{font-size:clamp(42px,12vw,60px);letter-spacing:.1em;margin:8px 0;}
- .hero .soundline{margin:12px auto;width:70%;}
- .hero-tagline{font-size:17px;letter-spacing:.2em;}
-}
